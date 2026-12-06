@@ -56,6 +56,7 @@ See the [User's Guide](Users%20Guide.md) for downloads, runtimes, installation a
 
 ## 🗺️ Roadmap
 
+* 2026-12-06: Fix: IDE error for multiple frameworks
 * 2026-11-19: Add: New class: MickeyMouse (Mickey Mouse head)
 * 2026-11-19: Add: Movements: Wave, Spiral
 * 2026-11-19: Add: New classes: Triangle, Diamond, Pentagon, Hexagon, Octagon, Star, Heart
